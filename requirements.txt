@@ -1,0 +1,12 @@
+streamlit
+ultralytics>=8.0.100
+torch
+torchvision
+facenet-pytorch
+opencv-python
+numpy
+pandas
+Pillow
+plotly
+scikit-learn
+tensorflow  # only if using mask_detector.py
